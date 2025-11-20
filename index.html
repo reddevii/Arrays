@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Simple Playlist</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>My Playlist Generator</h1>
+    <p>Click the button to generate a random playlist from my 10 songs.</p>
+
+    <div class="controls">
+      <label for="count">
+        Number of songs (1–10):
+        <input id="count" type="number" min="1" max="10" value="5">
+      </label>
+      <button id="generate">Generate Playlist</button>
+    </div>
+
+    <h2>Playlist</h2>
+    <ul id="playlist"></ul>
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>
+
